@@ -1,0 +1,53 @@
+# PDF del examen y documentos locales (no versionar)
+/EXAMEN*.pdf
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Entorno
+.env
+.env.*
+!.env.example
+!.env.docker
+
+# Backend Laravel
+/backend/vendor/
+/backend/node_modules/
+/backend/storage/*.key
+/backend/storage/logs/*
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/public/storage
+/backend/public/build
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
+
+# Frontend Angular
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
+/frontend/coverage/
+/frontend/.cache/
+
+# Dependencias y builds
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporales
+*.pid
+*.seed
